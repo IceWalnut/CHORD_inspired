@@ -1,0 +1,6 @@
+infer:
+  checkpoint: "./outputs/runs/overfit_test/checkpoints/best.pt"
+  device: "cuda"
+  output_dir: "./outputs/predictions/default"
+  pack_orm: true
+  save_png: true

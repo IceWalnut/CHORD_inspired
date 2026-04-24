@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rg --files \"D:/src/PC_Programmer_Qzz_ArtTest/FeelingAI/Source/FeelingAI/\")",
+      "Bash(powershell -Command \"Get-ChildItem 'D:\\\\src\\\\PC_Programmer_Qzz_ArtTest\\\\FeelingAI\\\\Source\\\\FeelingAI' | Select-Object -ExpandProperty Name\")",
+      "Bash(powershell *)",
+      "Bash(cmd *)",
+      "Bash(p4 edit *)",
+      "Bash(attrib *)",
+      "Bash(rg --files \"D:/src/PC_Programmer_Qzz_ArtTest/FeelingAI/Source\")",
+      "Bash(grep -E \"\\\\.\\(h|cpp\\)$\")",
+      "Bash(echo \"exit:$?\")",
+      "Bash(powershell.exe *)",
+      "Bash(cmd.exe *)",
+      "Bash(echo \"exit: $?\")",
+      "Bash(/c/Windows/System32/WindowsPowerShell/v1.0/powershell.exe -NoProfile -ExecutionPolicy Bypass -File \"D:\\\\src\\\\PC_Programmer_Qzz_ArtTest\\\\FeelingAI\\\\Content\\\\PythonScripts\\\\MotionBridge\\\\run_ue_python_script.ps1\" -ScriptPath \"D:\\\\src\\\\PC_Programmer_Qzz_ArtTest\\\\FeelingAI\\\\Content\\\\PythonScripts\\\\inspect_bp_gamemode_myspace.py\" -ExpectedArtifacts \"D:\\\\src\\\\PC_Programmer_Qzz_ArtTest\\\\FeelingAI\\\\Content\\\\PythonScripts\\\\Data\\\\Debug\\\\bp_gamemode_myspace_report.json\" -SuccessLogPattern \"[BP_INSPECT_DONE]\" -MaxWaitSeconds 300)",
+      "Bash(echo \"exit=$?\")",
+      "Bash(/c/Windows/System32/WindowsPowerShell/v1.0/powershell.exe *)",
+      "Bash(D:\\\\src\\\\PC_Qzz\\\\UE5_6_1\\\\Engine\\\\Binaries\\\\ThirdParty\\\\Python3\\\\Win64\\\\python.exe *)",
+      "Bash(\"D:\\\\src\\\\PC_Qzz\\\\UE5_6_1\\\\Engine\\\\Binaries\\\\ThirdParty\\\\Python3\\\\Win64\\\\python.exe\" \"D:\\\\src\\\\PC_Programmer_Qzz_ArtTest\\\\FeelingAI\\\\Content\\\\PythonScripts\\\\GetBPInfo\\\\generate_bp_doc.py\")",
+      "Bash(echo \"EXIT:$?\")",
+      "Bash(\"/d/src/PC_Qzz/UE5_6_1/Engine/Binaries/ThirdParty/Python3/Win64/python.exe\" Content/PythonScripts/GetBPInfo/generate_bp_doc.py)",
+      "Bash(python.exe \"Content/PythonScripts/GetBPInfo/generate_bp_doc.py\")",
+      "Bash(where python *)",
+      "Read(//d/src/PC_Qzz/UE5_6_1/Engine/Binaries/ThirdParty/Python3/Win64/**)",
+      "Bash(dir D:\\\\src\\\\PC_Programmer_Qzz_ArtTest\\\\FeelingAI\\\\Content\\\\PythonScripts\\\\Data\\\\Debug *)",
+      "Bash(python3 -c ' *)",
+      "Bash(python -c ' *)",
+      "Bash(python *)",
+      "Bash(python3 *)",
+      "Bash(dir *)",
+      "Bash(wsl *)",
+      "Bash(echo \"RC=$?\")",
+      "Bash(wsl.exe -d Ubuntu-22.04 ls /home/icewalnut/SentiAvatar/SentiAvatar_upstream/data/arkit_data/fbx_to_json_data_susu_retarget_maya/20250801)",
+      "Bash(wsl.exe echo *)"
+    ]
+  }
+}

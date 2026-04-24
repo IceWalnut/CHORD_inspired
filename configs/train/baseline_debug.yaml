@@ -1,0 +1,17 @@
+train:
+  seed: 42
+  epochs: 20
+  batch_size: 4
+  num_workers: 4
+  lr: 1.0e-4
+  device: "cuda"
+  output_dir: "./outputs/runs/baseline_debug"
+
+loss:
+  weights:
+    basecolor_l1: 1.0
+    normal_l1: 0.5
+    normal_cosine: 1.0
+    roughness_l1: 1.0
+    metallic_l1: 0.5
+    metallic_bce: 0.4

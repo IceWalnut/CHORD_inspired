@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "matpipe"
+version = "0.1.0"
+description = "CHORD-inspired PBR material generation pipeline"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch",
+    "torchvision",
+    "pyyaml",
+    "pillow",
+    "numpy",
+    "opencv-python",
+    "tqdm",
+    "datasets",
+    "huggingface_hub",
+    "matplotlib>=3.10.8",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+# uv：torch / torchvision 从 PyTorch CUDA 12.4 index 安装，而不是 PyPI 的 CPU 版
+[[tool.uv.index]]
+name = "pytorch-cu124"
+url = "https://download.pytorch.org/whl/cu124"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu124" }
+torchvision = { index = "pytorch-cu124" }

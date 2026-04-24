@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+.venv/
+
+# Data — 原始数据集和转换产物不入库，体积太大
+data/raw/
+data/cache/
+data/processed/
+
+# 训练产物 — checkpoint / 预测图 / 日志不入库
+outputs/runs/
+outputs/checkpoints/
+outputs/predictions/
+outputs/previews/
+outputs/logs/
+outputs/analysis/
+outputs/reports/
+outputs/ue_scripts/
+
+# Manifest 和 split 文件是脚本生成的，不入库
+# 如果想固定某次实验的 split，可以手动 git add -f
+data/manifests/
+data/splits/
+
+# IDE / OS
+.vscode/settings.json
+.idea/
+.history/
+*.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# 环境变量 / 密钥
+.env
+.env.*
+*.pem
+*.key

@@ -1,0 +1,20 @@
+dataset:
+  root: "./data/raw/matsynth"
+  manifest_path: "./data/manifests/materials.jsonl"
+  image_size: 512
+  crop_size: 512
+  random_flip: true
+  random_rotate_90: true
+
+  maps:
+    input: "diffuse"
+    targets: ["basecolor", "normal", "roughness", "metallic"]
+
+  conventions:
+    normal: "opengl"
+    basecolor_color_space: "srgb"
+    scalar_color_space: "linear"
+
+  split:
+    train: "./data/splits/train.txt"
+    val: "./data/splits/val.txt"

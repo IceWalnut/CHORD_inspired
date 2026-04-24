@@ -1,0 +1,9 @@
+model:
+  name: "rgb2pbr_unet"
+  in_channels: 3
+  base_channels: 64
+  out_heads:
+    basecolor: 3
+    normal: 3
+    roughness: 1
+    metallic: 1
